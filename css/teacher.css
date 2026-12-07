@@ -1,0 +1,33 @@
+/* =============================================================
+   LMS Portal — teacher.css
+   Styles for Teacher screens: course builder, quiz builder,
+   assessment management, submission review.
+   ============================================================= */
+.builder-section { padding: 1.5rem; }
+.builder-section + .builder-section { margin-top: 1.5rem; }
+.builder-section h3 { font-size: 1.05rem; display: flex; align-items: center; gap: .5rem; }
+.builder-section h3 i { color: var(--primary); }
+
+.icon-picker, .color-picker { display: flex; flex-wrap: wrap; gap: .5rem; }
+.icon-picker input, .color-picker input { position: absolute; opacity: 0; pointer-events: none; }
+.icon-picker label { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--bg-soft); border: 1px solid var(--border); cursor: pointer; font-size: 1.15rem; color: var(--muted); }
+.icon-picker input:checked + label { border-color: var(--primary); color: var(--primary); box-shadow: 0 0 0 3px rgba(59, 130, 246, .18); }
+.color-picker label { width: 44px; height: 44px; border-radius: 12px; cursor: pointer; border: 2px solid transparent; }
+.color-picker input:checked + label { border-color: var(--text); box-shadow: 0 0 0 3px rgba(59, 130, 246, .25); }
+.icon-picker input:focus-visible + label, .color-picker input:focus-visible + label { outline: 2px solid var(--primary); }
+
+.preview-sticky { position: sticky; top: calc(var(--topbar-h) + 1.5rem); }
+
+.question-item .option-row { display: flex; align-items: center; gap: .6rem; }
+.question-item .option-row + .option-row { margin-top: .5rem; }
+.question-item .option-row .form-check-input { margin: 0; flex-shrink: 0; width: 1.2em; height: 1.2em; cursor: pointer; }
+.question-item .option-row .form-check-input:checked { background-color: var(--success); border-color: var(--success); }
+
+.assess-card { padding: 1.25rem; height: 100%; display: flex; flex-direction: column; }
+.assess-card h3 { font-size: 1.05rem; margin: .6rem 0 .3rem; }
+.assess-meta { display: flex; flex-wrap: wrap; gap: .4rem 1rem; color: var(--muted); font-size: .82rem; margin: .5rem 0 1rem; }
+.assess-card .actions { margin-top: auto; display: flex; gap: .5rem; }
+
+.submission-item { padding: 1rem; border: 1px solid var(--border); border-radius: 12px; background: var(--bg-soft); }
+.submission-item + .submission-item { margin-top: .75rem; }
+.file-chip { display: inline-flex; align-items: center; gap: .4rem; background: var(--card-2); border: 1px solid var(--border); border-radius: 8px; padding: .25rem .6rem; font-size: .8rem; }

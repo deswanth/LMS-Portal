@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & temp
+*.log
+*.tmp
+.cache/
+
+# Node (if tooling is added later)
+node_modules/
+package-lock.json
+
+# Large local demo media (keep folders, ignore heavy files)
+assets/videos/*.mp4
+assets/videos/*.webm
+assets/videos/*.mov
+!assets/videos/.gitkeep

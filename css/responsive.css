@@ -1,0 +1,59 @@
+/* =============================================================
+   LMS Portal — responsive.css
+   Breakpoints: ≤1199 (laptop) · ≤991 (tablet) · ≤575 (mobile)
+   ============================================================= */
+@media (max-width: 1199.98px) {
+  .content { padding: 1.5rem; }
+  .topbar { padding: .75rem 1.5rem; }
+}
+
+/* Tablet: sidebar becomes an off-canvas drawer */
+@media (max-width: 991.98px) {
+  .sidebar { transform: translateX(-100%); box-shadow: var(--shadow); }
+  body.sidebar-open .sidebar { transform: translateX(0); }
+  .sidebar-overlay { display: block; position: fixed; inset: 0; background: rgba(2, 6, 23, .55); z-index: 1035; opacity: 0; pointer-events: none; transition: opacity .3s ease; }
+  body.sidebar-open .sidebar-overlay { opacity: 1; pointer-events: auto; }
+  body.sidebar-open { overflow: hidden; }
+  .main { margin-left: 0; }
+  .auth-wrap { grid-template-columns: 1fr; }
+  .auth-side { display: none; }
+  .hero { padding: 4rem 0 3rem; }
+  .hero-float { display: none; }
+  .preview-sticky { position: static; }
+  .cal-day { min-height: 74px; }
+  .site-nav .navbar-collapse { padding: 1rem 0; }
+}
+
+/* Mobile */
+@media (max-width: 575.98px) {
+  .content { padding: 1rem; }
+  .topbar { padding: .6rem 1rem; gap: .5rem; }
+  .topbar-title small, .user-chip .user-name, .lang-select { display: none; }
+  .btn-icon { width: 36px; height: 36px; }
+  .welcome-banner { padding: 1.5rem; }
+  .welcome-banner h2, .page-head h2 { font-size: 1.3rem; }
+  .stat-card { padding: 1rem; }
+  .stat-icon { width: 44px; height: 44px; font-size: 1.2rem; }
+  .stat-value { font-size: 1.3rem; }
+  .notif-menu { width: calc(100vw - 2rem); }
+  .role-picker { grid-template-columns: 1fr 1fr 1fr; }
+  .cal-grid { gap: 3px; }
+  .cal-day { min-height: 54px; padding: .3rem; }
+  .cal-event { font-size: 0; padding: 0; width: 7px; height: 7px; border-radius: 50%; display: inline-block; }
+  .cal-event.assignment { background: var(--warning); }
+  .cal-event.exam { background: var(--secondary); }
+  .cal-event.overdue { background: var(--danger); }
+  .certificate { padding: 1.25rem; }
+  .certificate h2 { font-size: 1.4rem; }
+  .certificate .cert-name { font-size: 1.35rem; padding: 0 .5rem .3rem; }
+  .certificate .cert-foot { flex-direction: column; align-items: center; gap: 1rem; }
+  .question-text { font-size: 1.05rem; }
+  .table td, .table th { padding: .7rem .5rem; }
+  .hero-search { flex-direction: column; }
+}
+
+/* Print: only certificate content */
+@media print {
+  .sidebar, .topbar, .app-footer, .no-print { display: none !important; }
+  .main { margin: 0; }
+}

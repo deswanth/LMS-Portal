@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LMS Portal — a learning management system for admins, teachers and students. Courses, video lessons, quizzes, exams and certificates.">
+  <title>LMS Portal | Learn, Teach and Grow Online</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/student.css" rel="stylesheet">
+  <link href="css/responsive.css" rel="stylesheet">
+  <script src="js/theme.js"></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="navbar navbar-expand-lg site-nav" aria-label="Main navigation">
+    <div class="container">
+      <a class="brand p-0" href="index.html"><span class="brand-logo"><i class="bi bi-mortarboard-fill"></i></span><span>LMS Portal<small>Learn · Teach · Grow</small></span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation"><i class="bi bi-list text-reset fs-3"></i></button>
+      <div class="collapse navbar-collapse" id="siteNav">
+        <ul class="navbar-nav mx-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#main" data-i18n="nav.home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses" data-i18n="nav.courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features" data-i18n="nav.features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#roles" data-i18n="nav.roles">Roles</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2">
+          <select class="form-select form-select-sm lang-select" data-lang-select aria-label="Interface language"></select>
+          <button class="btn-icon" type="button" data-theme-toggle aria-label="Toggle theme"></button>
+          <a href="login.html" class="btn btn-soft" data-guest data-i18n="nav.login">Sign in</a>
+          <a href="register.html" class="btn btn-gradient" data-guest data-i18n="nav.register">Get started</a>
+          <a href="login.html" class="btn btn-gradient d-none" data-auth><i class="bi bi-speedometer2 me-1"></i><span data-i18n="goDashboard">Go to dashboard</span></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 fade-up">
+            <span class="hero-badge"><i class="bi bi-stars"></i><span data-i18n="hero.badge">Your complete online learning platform</span></span>
+            <h1><span data-i18n="hero.title">Learn, teach and grow — all in one place</span></h1>
+            <p class="hero-lead mb-4" data-i18n="hero.subtitle">A modern Learning Management System for admins, teachers and students. Courses, video lessons, quizzes, exams and certificates in a single website.</p>
+            <form class="hero-search mb-4" id="heroSearch" role="search">
+              <label for="heroQ" class="visually-hidden">Search courses</label>
+              <div class="input-icon flex-grow-1"><i class="bi bi-search"></i><input id="heroQ" name="q" class="form-control" type="search" placeholder="What do you want to learn today?" data-i18n-placeholder="searchCourses"></div>
+              <button class="btn btn-gradient px-4" type="submit" data-i18n="search">Search</button>
+            </form>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="register.html" class="btn btn-gradient btn-lg" data-guest><span data-i18n="hero.cta">Start learning free</span> <i class="bi bi-arrow-right ms-1"></i></a>
+              <a href="#courses" class="btn btn-soft btn-lg" data-i18n="hero.browse">Explore courses</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-visual">
+              <div class="hero-card">
+                <div class="course-thumb" style="--c1:#3B82F6;--c2:#8B5CF6;border-radius:14px"><i class="bi bi-play-circle-fill"></i></div>
+                <div class="d-flex justify-content-between align-items-center mt-3">
+                  <div><strong class="d-block">Modern Web Development</strong><small class="text-muted-x">Lesson 3 of 4 · Flexbox &amp; Grid</small></div>
+                  <span class="badge badge-soft green">75%</span>
+                </div>
+                <div class="progress progress-x mt-2"><div class="progress-bar" style="width:75%"></div></div>
+                <div class="row g-2 mt-3 text-center">
+                  <div class="col-4"><div class="card-x p-2" style="box-shadow:none"><strong class="d-block">12</strong><small class="text-muted-x">Lessons</small></div></div>
+                  <div class="col-4"><div class="card-x p-2" style="box-shadow:none"><strong class="d-block">92%</strong><small class="text-muted-x">Quiz score</small></div></div>
+                  <div class="col-4"><div class="card-x p-2" style="box-shadow:none"><strong class="d-block">3</strong><small class="text-muted-x">Certificates</small></div></div>
+                </div>
+              </div>
+              <div class="hero-float one"><span class="stat-icon success" style="width:38px;height:38px;font-size:1rem"><i class="bi bi-award"></i></span>Certificate earned!</div>
+              <div class="hero-float two"><span class="stat-icon warning" style="width:38px;height:38px;font-size:1rem"><i class="bi bi-lightning-charge"></i></span>Quiz: 5/5 correct</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="row g-3 mt-5 text-center">
+          <div class="col-6 col-md-3"><div class="card-x p-4"><div class="counter text-gradient" data-stat="courses">0</div><div class="text-muted-x">Courses</div></div></div>
+          <div class="col-6 col-md-3"><div class="card-x p-4"><div class="counter text-gradient" data-stat="students">0</div><div class="text-muted-x">Students</div></div></div>
+          <div class="col-6 col-md-3"><div class="card-x p-4"><div class="counter text-gradient" data-stat="teachers">0</div><div class="text-muted-x">Teachers</div></div></div>
+          <div class="col-6 col-md-3"><div class="card-x p-4"><div class="counter text-gradient" data-stat="lessons">0</div><div class="text-muted-x">Video lessons</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Featured courses ===== -->
+    <section class="section pt-4" id="courses">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Catalogue</span>
+          <h2 data-i18n="home.featured">Popular courses</h2>
+          <p class="text-muted-x" data-i18n="home.featuredSub">Explore the most enrolled courses on the portal</p>
+        </div>
+        <div class="row g-4" id="featured"></div>
+      </div>
+    </section>
+
+    <!-- ===== Features ===== -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Features</span>
+          <h2 data-i18n="home.features">Everything you need to learn and teach online</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3"><div class="card-x feature-card"><div class="stat-icon primary"><i class="bi bi-play-btn"></i></div><h3>Video lessons</h3><p>Structured playlists with progress tracking and lesson completion.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card-x feature-card"><div class="stat-icon secondary"><i class="bi bi-patch-question"></i></div><h3>Quizzes &amp; exams</h3><p>Instant scoring, timed exams with auto-submit and answer review.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card-x feature-card"><div class="stat-icon warning"><i class="bi bi-clipboard-check"></i></div><h3>Assignments</h3><p>Submit work, track deadlines on the calendar and receive grades.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card-x feature-card"><div class="stat-icon success"><i class="bi bi-award"></i></div><h3>Certificates</h3><p>Printable completion certificates the moment you finish a course.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card-x feature-card"><div class="stat-icon info"><i class="bi bi-folder2-open"></i></div><h3>Study materials</h3><p>PDF, PPT and DOC resources organised by course.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card-x feature-card"><div class="stat-icon primary"><i class="bi bi-graph-up-arrow"></i></div><h3>Progress &amp; reports</h3><p>Dashboards, charts and exportable reports for every role.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card-x feature-card"><div class="stat-icon secondary"><i class="bi bi-moon-stars"></i></div><h3>Dark &amp; light mode</h3><p>Comfortable viewing day or night, remembered across visits.</p></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card-x feature-card"><div class="stat-icon danger"><i class="bi bi-translate"></i></div><h3>Multi-language</h3><p>Switch the interface between English, Hindi and Telugu.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Roles ===== -->
+    <section class="section" id="roles">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Roles</span><h2 data-i18n="home.rolesTitle">Built for every role</h2></div>
+        <div class="row g-4">
+          <div class="col-lg-4"><div class="card-x role-card"><span class="avatar avatar-student mb-3"><i class="bi bi-mortarboard"></i></span><h3 class="h4">Students</h3><p class="text-muted-x mb-0">Learn at your own pace.</p>
+            <ul><li><i class="bi bi-check-circle-fill"></i>Browse, search and enroll in courses</li><li><i class="bi bi-check-circle-fill"></i>Watch lessons and take quizzes</li><li><i class="bi bi-check-circle-fill"></i>Submit assignments, earn certificates</li></ul>
+            <a href="register.html?role=student" class="btn btn-gradient mt-3" data-guest>Join as student</a></div></div>
+          <div class="col-lg-4"><div class="card-x role-card"><span class="avatar avatar-teacher mb-3"><i class="bi bi-person-video3"></i></span><h3 class="h4">Teachers</h3><p class="text-muted-x mb-0">Create and deliver great courses.</p>
+            <ul><li><i class="bi bi-check-circle-fill"></i>Build courses and upload materials</li><li><i class="bi bi-check-circle-fill"></i>Create quizzes, exams and assignments</li><li><i class="bi bi-check-circle-fill"></i>Monitor progress, grade and get feedback</li></ul>
+            <a href="register.html?role=teacher" class="btn btn-soft mt-3" data-guest>Join as teacher</a></div></div>
+          <div class="col-lg-4"><div class="card-x role-card"><span class="avatar avatar-admin mb-3"><i class="bi bi-shield-check"></i></span><h3 class="h4">Admins</h3><p class="text-muted-x mb-0">Oversee the whole platform.</p>
+            <ul><li><i class="bi bi-check-circle-fill"></i>Manage students and teachers</li><li><i class="bi bi-check-circle-fill"></i>Add, edit and delete courses</li><li><i class="bi bi-check-circle-fill"></i>Reports, statistics and activity</li></ul>
+            <a href="login.html?role=admin" class="btn btn-soft mt-3" data-guest>Admin sign in</a></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section pt-0">
+      <div class="container">
+        <div class="cta-band">
+          <h2 class="fw-800 mb-2">Ready to start your learning journey?</h2>
+          <p class="mb-4 opacity-75">Create a free account in seconds — no credit card, no setup.</p>
+          <a href="register.html" class="btn btn-light btn-lg fw-bold" data-guest>Create free account</a>
+          <a href="login.html" class="btn btn-light btn-lg fw-bold d-none" data-auth>Go to dashboard</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5"><a class="brand p-0 mb-3" href="index.html"><span class="brand-logo"><i class="bi bi-mortarboard-fill"></i></span><span>LMS Portal</span></a><p class="small">A frontend Learning Management System built with HTML5, CSS3, JavaScript and Bootstrap 5. Demo data is stored in your browser.</p></div>
+        <div class="col-6 col-lg-2"><h6 class="text-reset">Platform</h6><ul class="list-unstyled small d-grid gap-2"><li><a href="#courses">Courses</a></li><li><a href="#features">Features</a></li><li><a href="#roles">Roles</a></li></ul></div>
+        <div class="col-6 col-lg-2"><h6 class="text-reset">Account</h6><ul class="list-unstyled small d-grid gap-2"><li><a href="login.html">Sign in</a></li><li><a href="register.html">Register</a></li></ul></div>
+        <div class="col-lg-3"><h6 class="text-reset">Tech stack</h6><p class="small mb-0">HTML5 · CSS3 · JavaScript · Bootstrap 5 · LocalStorage · SessionStorage</p></div>
+      </div>
+      <hr class="my-4" style="border-color:var(--border)">
+      <p class="small text-center mb-0">© <span id="year"></span> LMS Portal · Built as a frontend portfolio project.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/language.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/courses.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

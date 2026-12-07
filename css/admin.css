@@ -1,0 +1,24 @@
+/* =============================================================
+   LMS Portal — admin.css
+   Styles for Admin screens: user management, reports, tables.
+   ============================================================= */
+.user-cell { display: flex; align-items: center; gap: .75rem; min-width: 200px; }
+.user-cell strong { display: block; font-size: .92rem; }
+.user-cell small { color: var(--muted); }
+
+.status-switch .form-check-input { width: 2.4em; height: 1.25em; cursor: pointer; }
+
+.table-wrap { overflow-x: auto; border-radius: var(--radius); }
+.table-actions { display: flex; gap: .35rem; justify-content: flex-end; }
+.table-actions .btn { width: 34px; height: 34px; padding: 0; display: inline-grid; place-items: center; }
+
+.chart-box { position: relative; height: 300px; }
+.chart-box.sm { height: 260px; }
+
+.kpi-ring { --val: 0; width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; background: conic-gradient(var(--primary) calc(var(--val) * 1%), var(--card-2) 0); position: relative; flex-shrink: 0; }
+.kpi-ring::before { content: ""; position: absolute; inset: 9px; border-radius: 50%; background: var(--card); }
+.kpi-ring span { position: relative; font-weight: 800; font-size: 1rem; }
+
+.health-row { display: flex; align-items: center; gap: 1rem; padding: .85rem 0; border-bottom: 1px solid var(--border); }
+.health-row:last-child { border-bottom: 0; }
+.health-row .grow { flex: 1; }
